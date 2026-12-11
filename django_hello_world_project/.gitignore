@@ -12,6 +12,7 @@ temp/
 
 # Local settings
 local.settings.json
+.env
 
 # Virtual enviroment
 .venv/
