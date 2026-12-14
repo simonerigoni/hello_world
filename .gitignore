@@ -1,4 +1,7 @@
-﻿# Files, directories or patterns that should be excluded from Git tracking
+# Files, directories or patterns that should be excluded from Git tracking
+
+# Temp stuff
+temp/
 
 # Python compiled files
 *.pyc
@@ -13,9 +16,6 @@
 *.pdb
 
 # Actual project folders and files
-
-# Temp stuff
-temp/
 
 # Local settings
 .env
