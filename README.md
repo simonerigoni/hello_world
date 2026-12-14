@@ -10,7 +10,7 @@ It is nice to start a project with an Hello World to make sure that everything i
 
 In the [TODO.md](TODO.md) file you can find the list of tasks and ongoing activities.
 
-## Licensing and acknowledgements
+## Licensing and Acknowledgements
 
 Have a look at [LICENSE.md](LICENSE.md).
 
