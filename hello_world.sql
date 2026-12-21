@@ -1,3 +1,3 @@
 -- Print 'Hello World!'
 
-PRINT N'Hello World!';
+print N'Hello World!';
