@@ -13,5 +13,5 @@ temp/
 # Local settings
 .env
 
-# Virtual enviroment
+# Virtual environment
 .venv/

@@ -14,7 +14,7 @@ temp/
 local.settings.json
 .env
 
-# Virtual enviroment
+# Virtual environment
 .venv/
 
 # Big files
