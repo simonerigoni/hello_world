@@ -10,9 +10,9 @@ This project uses Python 3.11.9 and the most important packages are:
 
 - [azure-functions](https://pypi.org/project/azure-functions/)
 
-To create the virtual enviroment you can run `python -m venv .venv`.
+To create the virtual environment you can run `python -m venv .venv`.
 
-To activate your newly created virtual enviroment run `.\.venv\Scripts\Activate.ps1`
+To activate your newly created virtual environment run `.\.venv\Scripts\Activate.ps1`
 
 To install the needed python packages you can run `pip install -r requirements.txt`.
 

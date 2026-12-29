@@ -23,7 +23,7 @@ temp/
 # Logs
 logs/
 
-# Virtual enviroment
+# Virtual environment
 .venv/
 
 # pytest cache files 

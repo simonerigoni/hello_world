@@ -11,7 +11,7 @@ This project uses Python 3.11.9 and the most important packages are:
 - [django](https://www.djangoproject.com/)
 - [python-dotenv](https://github.com/theskumar/python-dotenv)
 
-To create the virtual enviroment you can run `python -m venv .venv`.
+To create the virtual environment you can run `python -m venv .venv`.
 
 To install the dependencies you can run `pip install -r requirements.txt`.
 

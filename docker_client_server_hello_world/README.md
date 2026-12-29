@@ -10,9 +10,9 @@ A simple example of two Docker containers communicating. One container runs a Fl
 
 This project uses Python 3.11.9
 
-To setup a new local enviroment and install all dependencies you can run `.\my_scripts\Set-Up.ps1`
+To setup a new local environment and install all dependencies you can run `.\my_scripts\Set-Up.ps1`
 
-Alternatively to create the virtual enviroment you can run `python -m venv .venv` in client and server folder.
+Alternatively to create the virtual environment you can run `python -m venv .venv` in client and server folder.
 
 More informations in `requirements.txt`. I am providing a simplified version of the file and letting pip handle the dependencies to avoid maintenance overhead.
 
